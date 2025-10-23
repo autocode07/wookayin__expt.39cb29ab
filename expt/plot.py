@@ -1034,12 +1034,6 @@ def autoformat_xaxis(ax: Axes, scale: Optional[float] = None):
     scale = ax.xaxis.get_data_interval()[1]
 
   assert scale is not None
-  if scale >= 1e6:
-    ticks = FORMATTER_MEGA
-  elif scale >= 1e3:
-    ticks = FORMATTER_KILO
-  else:
-    ticks = None
 
   if ticks is not None:
     ax.xaxis.set_major_formatter(ticks)
