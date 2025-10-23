@@ -677,7 +677,7 @@ class HypothesisPlotter:
     return grid
 
 
-class HypothesisHvPlotter(HypothesisPlotter):
+class HypothesisHvPlotter():
 
   def __repr__(self):
     return "<HypothesisHvPlotter<{}>".format(self._parent)
