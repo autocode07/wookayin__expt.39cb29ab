@@ -108,7 +108,7 @@ def parse_run(log_dir, fillna=False, verbose=False) -> pd.DataFrame:
   return df
 
 
-class CSVLogReader(LogReader):
+class CSVLogReader():
   """Parse log data from progress.csv per convention."""
 
   def __init__(self, log_dir):
